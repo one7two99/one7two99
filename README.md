@@ -7,9 +7,8 @@ that make daily work faster — preferably from a terminal.
 Currently building a family of open-source split keyboard layouts:
 
 - **[Cadence](https://github.com/one7two99/cadence)** — 34-key Ferris Sweep,
-  the daily driver. Third iteration, most refined. Colemak-DH · Tap Dance
-  HRM · 13 layers · bilateral access · Code & CLI · Tiling WM · Firmware
-  safety layer · Vial/QMK
+  the daily driver. The third iteration, most refined: every lesson from Cadenza and Sonata applied
+  Colemak-DH · Tap Dance HRM · 13 layers · bilateral access · Code & CLI · Tiling WM · Firmware safety layer · Vial/QMK
   *34 keys. 13 layers. Every motion earned.*
 
 - **[Cadenza](https://github.com/one7two99/cadenza)** — 36-key Corne Choc,
