@@ -10,13 +10,18 @@ Currently building a family of open-source split keyboard layouts:
   the daily driver. Third iteration, most refined. Colemak-DH · Tap Dance
   HRM · 13 layers · bilateral access · Code & CLI · Tiling WM · Firmware
   safety layer · Vial/QMK
+  *34 keys. 13 layers. Every motion earned.*
+
 - **[Cadenza](https://github.com/one7two99/cadenza)** — 36-key Corne Choc,
-  the original. Colemak-DH · Tap Dance HRM · 11 layers · Code & CLI macros
-- *Sonata* — 28-key experiment in radical thumb-economy
+  the original. Colemak-DH · Tap Dance HRM · 11 layers · Code & CLI macros ·
+  Vial/QMK
+  
+- **[Sonata](https://github.com/one7two99/sonata)** — 28-key experiment in
+  radical thumb-economy. Colemak-DH home row · zero lateral stretch (no
+  inner column) · full bilateral HRM with cross-hand Meta+Alt · dedicated
+  Backspace · 10 layers · tuned for mixed English + German + shell/code
 
 All MIT licensed.
-
-*34 keys. 13 layers. Every motion earned.*
 
 **Interests:** Linux · self-hosted infrastructure · containerization ·
 privacy & security · GrapheneOS · QubesOS · Debian · openSUSE ·
