@@ -16,16 +16,6 @@ layout and one minimalist variant sharing the same layer architecture:
   Symbols · L11 Firmware safety layer · Vial/QMK
   *34 keys. Two thumbs less. Same rhythm.*
 
-- **[Sonata](https://github.com/one7two99/sonata)** — 28-key
-  minimalist variant of Cadence. Same Colemak-DH base philosophy,
-  same layer architecture, same Tap Dance HRM — only the Base layer
-  differs (no pinky column). Cadence's L1 Overflow (Q/X mirrors) and
-  L12 Symbols (`, . / '` backup) were designed to make this work:
-  every character is reachable on Sonata's reduced grid through the
-  shared layer system. Runs on Ferris Sweep hardware as well — the
-  inner column is simply left unprogrammed. For users who want
-  Cadence's design but on a smaller footprint.
-
 - **[Cadenza](https://github.com/one7two99/cadenza)** *(predecessor,
   archived)* — 36-key Corne Choc. The original layout that
   established the design philosophy: Colemak-DH base, Tap Dance HRM,
